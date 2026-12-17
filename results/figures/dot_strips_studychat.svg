@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="490" viewBox="0 0 1160 490" font-family="Inter, Arial, sans-serif">
+<rect width="1160" height="490" fill="white"/>
+<text x="0" y="28" font-size="22" font-weight="700" fill="#14213D">StudyChat: student share of each topic</text>
+<text x="0" y="86" font-size="18" font-weight="600" fill="#14213D">LDA</text>
+<text x="0" y="108" font-size="14" fill="#4A5568">10 topics: 0 tutor-only, 0 student-only</text>
+<rect x="260" y="60" width="880" height="60" rx="8" fill="#FBFAF6"/>
+<rect x="260" y="60" width="96.0" height="60" fill="#F6DCCB"/>
+<rect x="1044.0" y="60" width="96.0" height="60" fill="#D3E1F2"/>
+<line x1="700.0" y1="64" x2="700.0" y2="116" stroke="#C9C4B8" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="586.5" cy="74" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="658.7" cy="78" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="669.9" cy="82" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="672.5" cy="86" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="681.1" cy="90" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="732.7" cy="94" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="755.0" cy="98" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="909.8" cy="102" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="927.9" cy="106" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="1022.5" cy="77" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<text x="0" y="162" font-size="18" font-weight="600" fill="#14213D">NMF</text>
+<text x="0" y="184" font-size="14" fill="#4A5568">10 topics: 0 tutor-only, 0 student-only</text>
+<rect x="260" y="136" width="880" height="60" rx="8" fill="#FBFAF6"/>
+<rect x="260" y="136" width="96.0" height="60" fill="#F6DCCB"/>
+<rect x="1044.0" y="136" width="96.0" height="60" fill="#D3E1F2"/>
+<line x1="700.0" y1="140" x2="700.0" y2="192" stroke="#C9C4B8" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="506.5" cy="150" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="583.0" cy="154" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="633.8" cy="158" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="684.5" cy="162" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="703.4" cy="166" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="714.6" cy="170" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="743.0" cy="174" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="822.1" cy="178" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="876.3" cy="182" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="1008.7" cy="153" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<text x="0" y="238" font-size="18" font-weight="600" fill="#14213D">BERTopic</text>
+<text x="0" y="260" font-size="14" fill="#4A5568">6 topics: 0 tutor-only, 0 student-only</text>
+<rect x="260" y="212" width="880" height="60" rx="8" fill="#FBFAF6"/>
+<rect x="260" y="212" width="96.0" height="60" fill="#F6DCCB"/>
+<rect x="1044.0" y="212" width="96.0" height="60" fill="#D3E1F2"/>
+<line x1="700.0" y1="216" x2="700.0" y2="268" stroke="#C9C4B8" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="688.8" cy="226" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="691.4" cy="230" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="694.8" cy="234" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="697.4" cy="238" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="718.9" cy="242" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="780.0" cy="246" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<text x="0" y="314" font-size="18" font-weight="600" fill="#14213D">Zero-shot, embedding</text>
+<text x="0" y="336" font-size="14" fill="#4A5568">6 topics: 0 tutor-only, 0 student-only</text>
+<rect x="260" y="288" width="880" height="60" rx="8" fill="#FBFAF6"/>
+<rect x="260" y="288" width="96.0" height="60" fill="#F6DCCB"/>
+<rect x="1044.0" y="288" width="96.0" height="60" fill="#D3E1F2"/>
+<line x1="700.0" y1="292" x2="700.0" y2="344" stroke="#C9C4B8" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="634.6" cy="302" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="677.6" cy="306" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="686.2" cy="310" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="735.3" cy="314" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="743.9" cy="318" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="782.6" cy="322" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<text x="0" y="390" font-size="18" font-weight="600" fill="#14213D">Zero-shot, NLI</text>
+<text x="0" y="412" font-size="14" fill="#4A5568">6 topics: 0 tutor-only, 0 student-only</text>
+<rect x="260" y="364" width="880" height="60" rx="8" fill="#FBFAF6"/>
+<rect x="260" y="364" width="96.0" height="60" fill="#F6DCCB"/>
+<rect x="1044.0" y="364" width="96.0" height="60" fill="#D3E1F2"/>
+<line x1="700.0" y1="368" x2="700.0" y2="420" stroke="#C9C4B8" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="616.6" cy="378" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="625.2" cy="382" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="643.2" cy="386" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="687.1" cy="390" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="720.6" cy="394" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<circle cx="837.6" cy="398" r="7" fill="#4A5568" fill-opacity="0.8"/>
+<text x="270.0" y="448" font-size="14" text-anchor="middle" fill="#4A5568">0%</text>
+<text x="356.0" y="448" font-size="14" text-anchor="middle" fill="#4A5568">10%</text>
+<text x="700.0" y="448" font-size="14" text-anchor="middle" fill="#4A5568">50%</text>
+<text x="1044.0" y="448" font-size="14" text-anchor="middle" fill="#4A5568">90%</text>
+<text x="1130.0" y="448" font-size="14" text-anchor="middle" fill="#4A5568">100%</text>
+<text x="700.0" y="474" font-size="15" text-anchor="middle" fill="#14213D">Share of the topic from student documents</text>
+</svg>

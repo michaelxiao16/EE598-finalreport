@@ -1,0 +1,6 @@
+# Separate environment for src/label_topics.py (local Qwen2.5-7B-Instruct topic naming).
+# Kept apart from requirements.txt to avoid library conflicts. Tested with Python 3.12.
+numpy==2.5.5
+torch==2.15.0
+transformers==5.27.0
+accelerate==1.16.0

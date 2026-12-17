@@ -1,0 +1,20 @@
+# Main environment: preprocessing, k-means, LDA/NMF/LSA, BERTopic, zero-shot classification, figures.
+# Tested with Python 3.12.
+numpy==2.5.3
+pandas==3.0.6
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+openpyxl==3.1.5
+nltk==3.10.3
+spacy==3.8.14
+contractions==0.1.73
+clean-text==0.7.1
+wordcloud==1.9.6
+yellowbrick==1.5
+bertopic==0.17.4
+umap-learn==0.5.12
+hdbscan==0.8.44
+sentence-transformers==6.2.0
+transformers==5.22.2
+torch==2.15.0

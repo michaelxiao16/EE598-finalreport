@@ -1,0 +1,11 @@
+topic,student share %,weight (docs),top words
+1,27.5,441.5,"tensor, layer, loss, pytorch, batch, shape, size, training"
+2,36.4,476.7,"dataframe, row, column, duplicate, panda, value, print, drop"
+9,42.3,239.9,"ai, film, technology, human, generative ai, generative, worker, people"
+3,48.2,494.3,"node, prefix, word, tree, child, queue, trie, cost"
+4,50.4,407.0,"frequency table, frequency, ngram, probability, sequence, table, character, calculate probability"
+5,51.7,511.9,"regression, score, model, polynomial, equation, coefficient, regression model, feature"
+10,55.0,267.6,"markdown, markdown table, table, convert markdown, convert, datum, format, format markdown"
+8,64.2,92.4,"blood, cell, blood cell, pus, pus cell, red blood, red, cell count"
+6,70.5,230.0,"query, sql, sql query, panda, panda query, query panda, column, group"
+7,85.9,271.6,"temperature, device, test model, rnn, training loop, loop test, loop, temperature break"

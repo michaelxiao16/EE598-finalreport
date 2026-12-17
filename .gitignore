@@ -1,0 +1,28 @@
+# Datasets: download them as described in README.md
+data/
+
+# Pipeline outputs are not committed, except the key result tables whitelisted below
+results/**
+!results/**/
+!results/SUMMARY.md
+!results/figures/*.svg
+!results/figures/*.png
+!results/*/*/DECISIONS.md
+!results/*/*/topics_student.md
+!results/*/*/topics_tutor.md
+!results/*/*/tune_metrics.csv
+!results/*/*/joint_speaker_share.csv
+!results/*/bertopic/joint_speaker_share.png
+!results/*/bertopic/compare_tutor_student.png
+!results/*/kmeans/step4_final_clusters/*.png
+!results/*/kmeans/step5_compare/*.png
+!results/*/zsc/*/speaker_share.csv
+!results/*/zsc/*/SPEAKER_SHARE.md
+!results/*/zsc/*/EVALUATION_*.md
+!results/*/zsc/ITERATIONS.csv
+!results/*/zsc/SHARE_CHECK.md
+
+__pycache__/
+*.pyc
+.DS_Store
+~$*.xlsx

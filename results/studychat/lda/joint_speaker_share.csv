@@ -1,0 +1,11 @@
+topic,student share %,weight (docs),top words
+4,36.8,516.4,"model, training, datum, output, dataset, loss, layer, input"
+6,45.2,212.0,"file, python, environment, run, command, step, code, change"
+5,46.5,718.8,"column, dataframe, row, value, dataset, datum, code, panda"
+1,46.8,552.6,"node, word, prefix, character, method, cost, suggestion, trie"
+10,47.8,443.6,"character, sequence, probability, table, frequency, function, ngram, count"
+8,53.8,498.0,"model, feature, score, datum, regression, dataset, performance, polynomial"
+2,56.4,140.0,"ai, blood, work, technology, cell, film, human, kidney"
+3,74.4,128.4,"tensor, pytorch, shape, dimension, people, element, create tensor, numpy"
+9,76.5,178.4,"node, move, child, child node, move child, table, node move, code"
+7,87.5,65.9,"enter, generate, support, text, vector, support vector, hyperplane, boundary"
